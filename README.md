@@ -9,6 +9,10 @@ This project focuses on **real-time plant disease detection** using the **YOLOv8
 The system is designed to accurately detect and classify plant diseases from images and videos. It also includes tracking functionality to follow detected plants or leaves across video frames using `track.py`.
 
 The goal of this project is to help farmers and researchers identify plant diseases early, ensuring better crop health and productivity.
+## 🔍 Key Highlights
+- Implemented using YOLOv8 for object detection  
+- Applied computer vision techniques for plant classification  
+- Real-time detection capability  
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -53,7 +57,7 @@ The goal of this project is to help farmers and researchers identify plant disea
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/muqadasejaz/-Plant-Detection-using-YOLOv8
+git clone https://github.com/Ajaykodthiwada/Medicinal-Plant-Detection-YOLOv8.git
 ```
 
 ### 2. Install Dependencies
@@ -219,17 +223,14 @@ https://github.com/user-attachments/assets/721ff69f-94c4-4e19-a1f6-907eab541693
 
 ## 👤 Author
 
-Muqadas Ejaz
+Ajay Kodthiwada  
 
-BS Computer Science (AI Specialization)
+Machine Learning Engineer  
+Java (5⭐ HackerRank)  
+AI/ML & Computer Vision Enthusiast  
 
-AI/ML Engineer
-
-Data Science & Gen AI Enthusiast
-
-📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/muqadasejaz/)  
-
-🌐 GitHub: [github.com/muqadasejaz](https://github.com/muqadasejaz)
+GitHub: https://github.com/Ajaykodthiwada  
+LinkedIn: https://www.linkedin.com/in/ajay-kodthiwada
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
